@@ -17,7 +17,7 @@ class LoginScren extends StatefulWidget {
 class _LoginScrenState extends State<LoginScren> {
   final GoogleSignIn signIn=GoogleSignIn.instance;
   String? error;
- 
+ final FirebaseMessaging _messaging=FirebaseMessaging.instance;
   
   Future<User?>_handleSignIn()async{
     try{
@@ -65,7 +65,7 @@ class _LoginScrenState extends State<LoginScren> {
               decoration: InputDecoration(
                 
                 border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(12)
+                  borderRadius: BorderRadius.circular(16)
                 )
               ),
             ),
@@ -74,7 +74,7 @@ class _LoginScrenState extends State<LoginScren> {
               decoration: InputDecoration(
                 
                 border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(12)
+                  borderRadius: BorderRadius.circular(19)
                 )
               ),
             ),
